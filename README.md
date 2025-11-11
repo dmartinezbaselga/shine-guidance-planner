@@ -1,3 +1,5 @@
+# SHINE Guidance Planner
+
 This repository contains the Guidance Planner for the paper:
 
 ```bibtex
